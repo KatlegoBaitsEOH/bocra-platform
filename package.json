@@ -2,13 +2,9 @@
   "name": "bocra-platform-frontend-only",
   "private": true,
   "version": "1.0.0",
-  "workspaces": [
-    "apps/frontend"
-  ],
   "scripts": {
-    "install:all": "npm install --workspaces",
-    "dev": "npm --workspace apps/frontend run dev",
-    "build": "npm --workspace apps/frontend run build",
-    "preview": "npm --workspace apps/frontend run preview"
+    "dev": "npm --prefix apps/frontend run dev",
+    "build": "npm --prefix apps/frontend run build",
+    "preview": "npm --prefix apps/frontend run preview"
   }
 }
